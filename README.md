@@ -92,6 +92,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Trezor](https://trezor.io/) – Open-source hardware wallet.
 - [WalletConnect](https://walletconnect.com/) – Protocol for connecting wallets to dApps.
 - [Safe (Gnosis Safe)](https://safe.global/) – Multi-signature wallet for smart contract assets.
+- [IMBA Wallet](https://imbawallet.com/) – Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) on web and Telegram Mini App with instant virtual Visa/Mastercard cards, 150+ country travel eSIMs, and MIT AI Agent MCP servers.
 
 ## DeFi (Decentralized Finance)
 
