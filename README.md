@@ -124,6 +124,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Slither](https://github.com/crytic/slither) – Static analysis framework for Solidity.
 - [CertiK](https://www.certik.com/) – Blockchain security audits and monitoring.
 - [Tornado Cash](https://tornado.cash/) – Privacy-preserving transaction protocol.
+- [OLEG x402 Tools](https://x402.fored.id/) – Pay-per-call HTTP 402 (Base USDC) smart-contract, DNS/TLS, and supply-chain security audit APIs with an MCP server.
 
 ## Data, Analytics & Indexing
 
