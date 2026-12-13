@@ -84,6 +84,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Infura](https://www.infura.io/) – Managed blockchain node infrastructure.
 - [Alchemy](https://www.alchemy.com/) – Blockchain developer platform and APIs.
 - [QuickNode](https://www.quicknode.com/) – High-performance blockchain node provider.
+- [Holosol](https://holosol.xyz/) - Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, gRPC, and snapshot provider with x402 v2 pay-per-call billing and Zero-SDK plain-URL sessions.
 
 ## Wallets & Key Management
 
