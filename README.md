@@ -132,6 +132,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Glassnode](https://glassnode.com/) – On-chain market intelligence and analytics.
 - [Nansen](https://www.nansen.ai/) – Blockchain analytics and wallet intelligence.
 - [Etherscan](https://etherscan.io/) – Ethereum blockchain explorer.
+- [AutoCat](https://autocatsol.com/) – Free browser toolkit that reads public Solana token data: pool depth and slippage at your size, contract risk flags, bundler and wallet-cluster views, and LP burn checks, with no wallet connection and no account.
 
 ## Governance & DAOs
 
