@@ -84,6 +84,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Infura](https://www.infura.io/) – Managed blockchain node infrastructure.
 - [Alchemy](https://www.alchemy.com/) – Blockchain developer platform and APIs.
 - [QuickNode](https://www.quicknode.com/) – High-performance blockchain node provider.
+- [NyxSynth Testnet Validators](https://github.com/NyxSynth/testnet-validators) - Open-source MIT Docker Compose validator kit and operator health-check scripts for running post-quantum ML-DSA-65/ML-KEM-768 consensus nodes.
 
 ## Wallets & Key Management
 
