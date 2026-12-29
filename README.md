@@ -132,6 +132,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Glassnode](https://glassnode.com/) – On-chain market intelligence and analytics.
 - [Nansen](https://www.nansen.ai/) – Blockchain analytics and wallet intelligence.
 - [Etherscan](https://etherscan.io/) – Ethereum blockchain explorer.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) – Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, trading Signals, and a no-key MCP server.
 
 ## Governance & DAOs
 
