@@ -1,35 +1,36 @@
-# Awesome Blockchain [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Blockchain
 
-[![DOI](https://zenodo.org/badge/1123972125.svg)](https://doi.org/10.5281/zenodo.19673130) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1123972125.svg)](https://doi.org/10.5281/zenodo.19673130)
+
+## Table of Contents
+
+- [Foundations & Concepts](#foundations-concepts)
+- [Layer 1 Blockchains](#layer-1-blockchains)
+- [Layer 2 & Scaling](#layer-2-scaling)
+- [Smart Contract Platforms](#smart-contract-platforms)
+- [Development Frameworks & SDKs](#development-frameworks-sdks)
+- [Nodes, Clients & Infrastructure](#nodes-clients-infrastructure)
+- [Wallets & Key Management](#wallets-key-management)
+- [DeFi (Decentralized Finance)](#defi-decentralized-finance)
+- [NFTs & Digital Assets](#nfts-digital-assets)
+- [Interoperability & Oracles](#interoperability-oracles)
+- [Security, Auditing & Privacy](#security-auditing-privacy)
+- [Data, Analytics & Indexing](#data-analytics-indexing)
+- [Governance & DAOs](#governance-daos)
+- [Enterprise & Consortium Blockchain](#enterprise-consortium-blockchain)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of platforms, protocols, tools, frameworks, standards, and learning resources for **blockchain technology**, covering distributed ledgers, smart contracts, Web3 infrastructure, and decentralized applications.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Foundations & Concepts](#foundations--concepts)
-- [Layer 1 Blockchains](#layer-1-blockchains)
-- [Layer 2 & Scaling](#layer-2--scaling)
-- [Smart Contract Platforms](#smart-contract-platforms)
-- [Development Frameworks & SDKs](#development-frameworks--sdks)
-- [Nodes, Clients & Infrastructure](#nodes-clients--infrastructure)
-- [Wallets & Key Management](#wallets--key-management)
-- [DeFi (Decentralized Finance)](#defi-decentralized-finance)
-- [NFTs & Digital Assets](#nfts--digital-assets)
-- [Interoperability & Oracles](#interoperability--oracles)
-- [Security, Auditing & Privacy](#security-auditing--privacy)
-- [Data, Analytics & Indexing](#data-analytics--indexing)
-- [Governance & DAOs](#governance--daos)
-- [Enterprise & Consortium Blockchain](#enterprise--consortium-blockchain)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & Concepts
 
@@ -151,16 +152,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Ethereum Developer Docs](https://ethereum.org/en/developers/docs/) – Official documentation for Ethereum development.
 - [Solana Developer Docs](https://docs.solana.com/) – Guides for building on Solana.
 - [Chainlink Tutorials](https://docs.chain.link/) – Oracle integration guides.
 
 ### Guides
+
 - [How Blockchains Work](https://www.investopedia.com/terms/b/blockchain.asp) – Practical overview of blockchain systems.
 - [Smart Contract Best Practices](https://consensys.github.io/smart-contract-best-practices/) – Security and design guidelines.
 - [Web3 Architecture](https://ethereum.org/en/web3/) – Overview of decentralized web architecture.
 
 ### Courses
+
 - *Blockchain Fundamentals* – Core blockchain concepts and cryptography.
 - *Ethereum & Smart Contracts* – Building decentralized applications.
 - *Web3 Infrastructure* – Nodes, indexing, and scalability.
